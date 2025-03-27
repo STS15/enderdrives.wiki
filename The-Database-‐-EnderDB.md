@@ -36,7 +36,7 @@ I released the mod initially with just the global scope, and 300 people download
 
 ### Limitations by Design
 
-The goal for this database is speed and safety.  Speed will always be an issue with any database, but especially this one since it **HAS ** to run on Java.  In the initial release I had type limits to the thousands.  In fact the formula was 2^k-1.  The 256k drive had over 16,000 types.  It was a golden age for like 48 hours.  Type limits have significantly dropped for gameplay mechanics.  I don't think it's fair to just outclass every other drive for almost nothing cost drives.  So now the type limit per drive only goes up to 255 on the 256k drive.  It basically got a *1/60th increase to storage!
+The goal for this database is speed and safety.  Speed will always be an issue with any database, but especially this one since it **HAS** to run on Java.  In the initial release I had type limits to the thousands.  In fact the formula was 2^k-1.  The 256k drive had over 16,000 types.  It was a golden age for like 48 hours.  Type limits have significantly dropped for gameplay mechanics.  I don't think it's fair to just outclass every other drive for almost nothing cost drives.  So now the type limit per drive only goes up to 255 on the 256k drive.  It basically got a *1/60th increase to storage!
 
 
 
